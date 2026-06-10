@@ -75,4 +75,4 @@ To download and experience Loadr yourself, grab the latest pre-compiled producti
 If you encounter any bugs, issues, or have feature requests, please open an issue in this repository. Feedback and architectural code reviews from fellow Software Engineers are highly appreciated!
 
 ---
-*Developed with 💙 by Amr Abdelazim*
+*Developed with 💙 by Amr Saeed*
